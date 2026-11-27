@@ -1,0 +1,6 @@
+{
+  "name": "Bina's PO Desk",
+  "description": "Scan mobile PO photos to auto-extract ice cream quantities and batch numbers into POUD and PORY sheets with Google Sheets sync.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
